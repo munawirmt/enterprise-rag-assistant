@@ -1,0 +1,13 @@
+streamlit
+langchain
+langchain-community
+langchain-classic
+langchain-text-splitters
+langchain-google-genai
+google-generativeai
+chromadb
+pypdf
+docx2txt
+openpyxl
+pandas
+python-dotenv
