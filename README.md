@@ -1,5 +1,8 @@
 # 🏢 Enterprise Knowledge Assistant (Multi-Format RAG Chatbot with RBAC)
 
+### 🔴 Live Demo: [Click here to try the Enterprise AI Assistant](https://enterprise-rag-assistant-ye7u6dntowxnsx2vc3ptrc.streamlit.app/)
+*(Demo HR Manager Password: `admin123`)*
+
 An enterprise-grade Retrieval-Augmented Generation (RAG) chatbot built with **Python, LangChain, Google Gemini API, ChromaDB, and Streamlit**. Designed to securely query internal company policies across multiple document formats with Role-Based Access Control (RBAC).
 
 ## 🚀 Key Enterprise Features
